@@ -1,0 +1,24 @@
+Dec 21 08:01:12 web-prod-01 CRON[1042]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 21 08:01:15 web-prod-01 CRON[1042]: pam_unix(cron:session): session closed for user root
+Dec 21 08:14:02 web-prod-01 sshd[1105]: Accepted publickey for deploy from 10.0.1.15 port 51234 ssh2: RSA SHA256:xYz123AbC456
+Dec 21 08:14:02 web-prod-01 sshd[1105]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 21 08:22:41 web-prod-01 sshd[1189]: Failed password for invalid user admin from 185.220.101.45 port 44120 ssh2
+Dec 21 08:22:43 web-prod-01 sshd[1189]: Failed password for invalid user root from 185.220.101.45 port 44122 ssh2
+Dec 21 08:22:45 web-prod-01 sshd[1189]: Failed password for invalid user test from 185.220.101.45 port 44125 ssh2
+Dec 21 08:22:47 web-prod-01 sshd[1189]: Failed password for invalid user ubuntu from 185.220.101.45 port 44129 ssh2
+Dec 21 08:22:49 web-prod-01 sshd[1189]: Failed password for invalid user postgres from 185.220.101.45 port 44133 ssh2
+Dec 21 08:22:51 web-prod-01 sshd[1189]: Failed password for invalid user oracle from 185.220.101.45 port 44138 ssh2
+Dec 21 08:22:49 web-prod-01 sshd[1189]: Failed password for invalid user postgres from 122.12.12.3 port 44133 ssh2
+Dec 21 08:22:51 web-prod-01 sshd[1189]: Failed password for invalid user oracle from 122.12.12.3 port 44138 ssh2
+Dec 21 08:30:10 web-prod-01 sshd[1240]: Failed password for deploy from 203.0.113.77 port 39810 ssh2
+Dec 21 08:35:19 web-prod-01 sshd[1298]: Accepted password for jdoe from 10.0.1.22 port 54901 ssh2
+Dec 21 08:45:01 web-prod-01 sshd[1350]: Failed password for jdoe from 45.33.32.156 port 60112 ssh2
+Dec 21 08:45:03 web-prod-01 sshd[1350]: Failed password for jdoe from 45.33.32.156 port 60114 ssh2
+Dec 21 08:45:05 web-prod-01 sshd[1350]: Failed password for jdoe from 45.33.32.156 port 60118 ssh2
+Dec 21 08:45:07 web-prod-01 sshd[1350]: Failed password for jdoe from 45.33.32.156 port 60120 ssh2
+Dec 21 08:45:09 web-prod-01 sshd[1350]: Failed password for jdoe from 45.33.32.156 port 60125 ssh2
+Dec 21 08:45:12 web-prod-01 sshd[1350]: Accepted password for jdoe from 45.33.32.156 port 60129 ssh2
+Dec 21 08:45:12 web-prod-01 sshd[1350]: pam_unix(sshd:session): session opened for user jdoe by (uid=0)
+Dec 21 09:00:01 web-prod-01 CRON[1402]: pam_unix(cron:session): session opened for user root by (uid=0)
+Dec 21 09:00:02 web-prod-01 CRON[1402]: pam_unix(cron:session): session closed for user root
+Dec 21 09:12:33 web-prod-01 sudo:     jdoe : TTY=pts/0 ; PWD=/home/jdoe ; USER=root ; COMMAND=/bin/cat /etc/shadow
